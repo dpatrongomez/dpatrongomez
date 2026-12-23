@@ -10,7 +10,7 @@
 
   <br/>
 
-  <img src="./assets/stats.svg" width="100%" alt="+4 años en BBVA Tech · 7+ apps creadas · Técnico Superior DAM" />
+  <img src="./assets/stats.svg" width="100%" alt="+5 años en BBVA Tech · 7+ apps creadas · Técnico Superior DAM" />
 </div>
 
 <br/>
